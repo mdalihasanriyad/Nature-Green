@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nature Green Gardening – Grow Green. Live Better.</title>
+<meta name="description" content="Gardening tips, plant care guides and inspiration for beginners and experts. Grow green and live better with Nature Green Gardening.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="preloader" aria-label="Loading"><span class="leaf-spin">🌿</span></div>
+<div class="leaves" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo"><span>🍃</span> Nature Green</a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#tips">Tips</a><a href="#plants">Plant Guide</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <form class="nav-search" id="navSearch" role="search"><label class="sr" for="navQ">Search plants</label><input id="navQ" type="search" placeholder="Search plants…"></form>
+  <a href="#plants" class="btn btn-sm">Get Started</a>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <img class="hero-bg" src="" data-img="1466692476868-aef1dfb1e735" alt="Lush green garden in morning light" fetchpriority="high">
+  <div class="hero-in">
+    <h1 class="h-anim">Nature Green Gardening</h1>
+    <p class="tag h-anim">Grow Green. Live Better.</p>
+    <p class="h-anim">Discover simple, sustainable ways to grow healthy plants, build beautiful gardens and bring more calm into your everyday life.</p>
+    <div class="h-anim row"><a href="#tips" class="btn">Explore Tips</a><button class="btn btn-ghost" id="videoBtn">▶ Watch Video</button></div>
+    <div class="community h-anim"><span class="avs">🧑‍🌾👩‍🌾🧑‍🌾</span> Join 10,000+ gardeners growing together</div>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <div class="wrap"><h2 class="title">Why Choose Us</h2>
+  <div class="grid g4">
+    <article class="card feat reveal"><span class="ic">🌱</span><h3>Expert Gardening Tips</h3><p>Practical advice from growers with years of hands-on experience.</p></article>
+    <article class="card feat reveal"><span class="ic">📖</span><h3>Plant Guide</h3><p>Light, water and care details for popular plants, all in one place.</p></article>
+    <article class="card feat reveal"><span class="ic">♻️</span><h3>Eco Friendly</h3><p>Compost, rainwater and natural pest control for a healthier planet.</p></article>
+    <article class="card feat reveal"><span class="ic">✅</span><h3>Easy Steps</h3><p>Clear, beginner-friendly steps that take the guesswork out of growing.</p></article>
+  </div></div>
+</section>
+
+<section class="section soft curve" id="about">
+  <div class="wrap two">
+    <div class="reveal"><h2 class="title left">Let's Grow a Greener World Together</h2>
+      <p>Nature Green Gardening helps people of every experience level start, grow and enjoy their own green space, from a single windowsill pot to a full backyard garden.</p>
+      <p><strong>Our mission:</strong> make gardening simple, affordable and sustainable for everyone.</p>
+      <p><strong>Our vision:</strong> a world where every home, school and street has living greenery.</p>
+      <p>We favour sustainable methods: composting kitchen waste, collecting rainwater, mulching to save moisture and choosing plants that suit your climate.</p>
+      <a href="#how" class="btn">Discover More</a></div>
+    <div class="collage reveal"><img src="" data-img="1416879595882-3373a0480b5b" alt="Shelf of healthy potted plants" loading="lazy"><img src="" data-img="1459411552884-841db9b3cc2a" alt="Colorful flower garden" loading="lazy"><img src="" data-img="1485955900006-10f4d324d411" alt="Hands planting a seedling" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap"><h2 class="title">How It Works</h2>
+  <ol class="steps">
+    <li class="reveal"><span class="badge">1</span><h3>Prepare Your Space</h3><p>Choose a sunny spot, loosen the soil and mix in compost.</p></li>
+    <li class="arrow" aria-hidden="true">➜</li>
+    <li class="reveal"><span class="badge">2</span><h3>Plant &amp; Care</h3><p>Plant at the right depth, water well and mulch around the base.</p></li>
+    <li class="arrow" aria-hidden="true">➜</li>
+    <li class="reveal"><span class="badge">3</span><h3>Enjoy the Greenery</h3><p>Watch your garden thrive, harvest, relax and share the joy.</p></li>
+  </ol></div>
+</section>
+
+<section class="section soft" id="tips">
+  <div class="wrap"><h2 class="title">Gardening Tips</h2><div class="grid g3" id="tipGrid"></div>
+  <p class="center"><button class="btn" id="allTips">View All Tips</button></p></div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="wrap"><h2 class="title">Garden Gallery</h2>
+  <div class="filters" id="galFilters" role="group" aria-label="Gallery categories"></div>
+  <div class="gallery" id="galGrid"></div></div>
+</section>
+
+<section class="section soft curve" id="plants">
+  <div class="wrap"><h2 class="title">Plant Guide</h2>
+  <div class="tools"><label class="sr" for="plantQ">Search plants</label><input id="plantQ" type="search" placeholder="Search by name or description…">
+  <div class="filters" id="plantFilters" role="group" aria-label="Plant categories"></div></div>
+  <div class="grid g4" id="plantGrid" aria-live="polite"></div>
+  <p class="empty" id="plantEmpty" hidden>🌵 No plants match your search. Try another name or choose "All".</p></div>
+</section>
+
+<section class="section dark" id="benefits">
+  <div class="wrap"><h2 class="title light">Gardening Benefits</h2>
+  <div class="grid g4">
+    <div class="ben reveal"><span>🌍</span><h3>Cleaner Environment</h3><p>Plants reduce dust and cool your surroundings.</p></div>
+    <div class="ben reveal"><span>🌬️</span><h3>Better Air Quality</h3><p>Leaves absorb CO₂ and release fresh oxygen.</p></div>
+    <div class="ben reveal"><span>🧘</span><h3>Mental Wellness</h3><p>Time with plants lowers stress and lifts mood.</p></div>
+    <div class="ben reveal"><span>🌿</span><h3>Sustainable Lifestyle</h3><p>Grow your own food and waste less.</p></div>
+  </div>
+  <div class="stats">
+    <div><b data-count="10" data-suf="K+">0</b><span>Happy Gardeners</span></div>
+    <div><b data-count="5" data-suf="K+">0</b><span>Plant Varieties</span></div>
+    <div><b data-count="1" data-suf="M+">0</b><span>Green Impact</span></div>
+  </div></div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="wrap"><h2 class="title">What Gardeners Say</h2>
+  <div class="slider"><button class="arr" id="prev" aria-label="Previous review">‹</button>
+    <div class="slides" id="slides"></div>
+  <button class="arr" id="next" aria-label="Next review">›</button></div>
+  <div class="dots" id="dots"></div></div>
+</section>
+
+<section class="section soft curve" id="contact">
+  <div class="wrap two">
+    <div><h2 class="title left">Stay in Touch</h2>
+      <form class="card form" id="newsForm" novalidate><h3>Newsletter</h3><label for="nEmail">Email address</label><input id="nEmail" type="email" placeholder="you@example.com"><button class="btn">Subscribe</button><p class="msg" role="status"></p></form>
+      <ul class="info"><li>📍 12 Green Avenue, Dhaka, Bangladesh</li><li>📞 +880 1234 567890</li><li>✉️ hello@naturegreen.example</li></ul>
+      <div class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Pinterest">p</a></div></div>
+    <form class="card form" id="contactForm" novalidate><h3>Contact Us</h3>
+      <label for="cName">Name</label><input id="cName" type="text">
+      <label for="cEmail">Email</label><input id="cEmail" type="email">
+      <label for="cSub">Subject</label><input id="cSub" type="text">
+      <label for="cMsg">Message</label><textarea id="cMsg" rows="4"></textarea>
+      <button class="btn">Send Message</button><p class="msg" role="status"></p></form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap fgrid">
+    <div><a href="#home" class="logo light">🍃 Nature Green</a><p>Grow Green. Live Better.</p></div>
+    <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <div><h4>Gardening</h4><a href="#tips">Tips</a><a href="#plants">Plant Guide</a><a href="#gallery">Gallery</a></div>
+    <div><h4>Follow</h4><div class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="YouTube">▶</a></div></div>
+  </div>
+  <p class="copy">© 2026 Nature Green Gardening. Let's make our world greener together!</p>
+</footer>
+
+<button id="toTop" aria-label="Back to top">↑</button>
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" hidden><button id="lbClose" aria-label="Close">✕</button><img id="lbImg" alt=""></div>
+<script src="js/script.js"></script>
+</body>
+</html>
