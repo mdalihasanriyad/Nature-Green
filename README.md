@@ -118,10 +118,10 @@ Open `index.html` in your browser or use the VS Code Live Server extension.
 
 **Team Members:**
 
-1. Member 1 – Your Name
-2. Member 2 – Your Name
-3. Member 3 – Your Name
-4. Member 4 – Your Name
+1. Member 1 – Ali Hasan Riyad
+2. Member 2 – Sifat Sabrin Meghla
+3. Member 3 – Sadia Afrin Akhi
+4. Member 4 – Raihan Hossain
 
 ## 🌐 Live Demo
 
