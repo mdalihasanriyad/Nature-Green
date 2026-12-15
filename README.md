@@ -2,24 +2,6 @@
 
 ### Grow Green. Live Better.
 
-A beautiful, modern, and responsive gardening website designed to inspire people to grow plants, create beautiful gardens, and live a greener lifestyle.
-
-🌐 **Live Website:** https://nature-green.vercel.app/
-
----
-
-## 📖 About The Project
-
-│
-├── css/
-│   └── style.css
-│
-├── js/
-│   └── script.js
-│
-└── assets/
-    ├── images/
-    └── icons/
 ```
 
 ## 🌼 Website Sections
