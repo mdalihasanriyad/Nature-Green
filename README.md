@@ -10,26 +10,7 @@ A beautiful, modern, and responsive gardening website designed to inspire people
 
 ## 📖 About The Project
 
-**Nature Green Gardening** is an informational website that helps gardening enthusiasts learn about plants, gardening techniques, plant care, and eco-friendly living.
-
-The website provides useful gardening tips, plant information, garden inspiration, and beginner-friendly guides through a clean and attractive user interface.
-
-Our goal is to encourage everyone to make their surroundings greener and healthier.
-
-## ✨ Features
-
-- 🌱 Modern and responsive landing page
-- 🌿 Beautiful gardening-inspired UI design
-- 🪴 Plant Guide and plant information
-- 💡 Expert Gardening Tips
-- 🖼️ Garden Image Gallery
-- 🌍 Gardening and Environmental Benefits
-- 📊 Animated Statistics
-- ⭐ User Testimonials
-- 📩 Newsletter Subscription Form
-- 📬 Contact Form
-- 🎨 Smooth animations and hover effects
-- 📱 Mobile-friendly navigation
+**Nature Green Gardening
 - ⬆️ Back to Top functionality
 
 ## 🛠️ Technologies Used
