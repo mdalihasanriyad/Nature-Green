@@ -6,30 +6,6 @@
 
 ## 🌼 Website Sections
 
-1. **Home** – Introduction and welcome section.
-2. **Why Choose Us** – Main gardening features.
-3. **About Us** – Our mission and vision.
-4. **How It Works** – Beginner-friendly gardening steps.
-5. **Gardening Tips** – Useful plant care advice.
-6. **Garden Gallery** – Beautiful garden inspiration.
-7. **Plant Guide** – Plant information and care requirements.
-8. **Gardening Benefits** – Benefits of gardening and greenery.
-9. **Testimonials** – User reviews and feedback.
-10. **Newsletter & Contact** – Subscription and contact forms.
-11. **Footer** – Quick links and social media information.
-
-## 🚀 Getting Started
-
-Follow these steps to run the project locally.
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Open Project Folder
-
 ```bash
 cd Nature-Green
 ```
