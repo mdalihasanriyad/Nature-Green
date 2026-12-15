@@ -10,26 +10,6 @@ A beautiful, modern, and responsive gardening website designed to inspire people
 
 ## 📖 About The Project
 
-**Nature Green Gardening
-- ⬆️ Back to Top functionality
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website Structure |
-| CSS3 | Styling and Responsive Design |
-| JavaScript | Functionality and Animations |
-| Google Fonts | Typography |
-| Font Awesome / Icons | Icons (if included) |
-| Vercel | Website Deployment |
-
-## 📂 Project Structure
-
-```text
-Nature-Green/
-│
-├── index.html
 │
 ├── css/
 │   └── style.css
